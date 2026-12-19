@@ -9,7 +9,7 @@ en: &DEFAULT_EN
     buttonlink: "https://store.steampowered.com/app/3521080/ONEiRA/?utm_source=website&utm_medium=other&utm_campaign=wishlist&utm_content=header"
     CTA: "JOIN OUR DISCORD TO FOLLOW DEVELOPMENT"
     content:
-      - title: "Explore Surreal, Immersive Dreamscapes"
+      - title: "Explore Unique, Surreal, and Immersive Dreamscapes made by humans."
         desc: "No AI was used to make this game. We're a volunteer team spread across the world, and we used no generative AI at any stage of development. We hope you enjoy your trip through our world!"
         image: /assets/img/oneira/picture_0.jpg
         alt:
