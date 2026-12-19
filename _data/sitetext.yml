@@ -10,26 +10,26 @@ en: &DEFAULT_EN
     CTA: "JOIN OUR DISCORD TO FOLLOW DEVELOPMENT"
     content:
       - title: "Explore Surreal, Immersive Dreamscapes"
-        desc: "No AI was used to make this game. We're a volunteer team spread across the world, and we used no generative AI at any stage of development. ONEiRA is an atmospheric adventure where you are encouraged to lose yourself to the sights and sounds and happenings of the world while working to untangle anomalies hidden in the dreamscape."
+        desc: "No AI was used to make this game. We're a volunteer team spread across the world, and we used no generative AI at any stage of development. We hope you enjoy your trip through our world!"
         image: /assets/img/oneira/picture_0.jpg
         alt:
-        link: '#p1'
+        link: '#p3'
         layout: "left"
       - title: "Wander Through the Dream"
-        desc: "In this unhurried space there is no combat though you may traverse deadly puzzles and challenges. Cryptic messages and lingering voices will pull you deep into a narrative driven psychological mystery."
-        image: /assets/img/oneira/picture_1.jpg
+        desc: "ONEiRA is an atmospheric adventure where you are encouraged to lose yourself to the sights and sounds and happenings of the world while working to untangle anomalies hidden in the dreamscape. In this unhurried space there is no combat though you may traverse deadly puzzles and challenges."
+        image: /assets/img/oneira/picture_3.jpg
         alt:
         link: '#p2'
         layout: "right"
       - title: "Uncover Secrets Buried in the Mind"
-        desc: "Listen closely to the characters you encounter. Will you uncover what lies beneath, or lose yourself in the dream?"
+        desc: "Cryptic messages and lingering voices will pull you deep into a narrative driven psychological mystery."
         image: /assets/img/oneira/picture_2.jpg
         alt:
-        link: '#p3'
+        link: '#p1'
         layout: "left"
       - title: "Listen to Those You Meet"
-        desc: "Listen closely to the beings you encounter, as some know more than they let on. Will you uncover what lies beneath, or let the dream keep its secrets?"
-        image: /assets/img/oneira/picture_3.jpg
+        desc: "Listen closely to the beings you encounter, as some know more than they let on. Will you uncover what lies beneath, or succumb to its mystery?"
+        image: /assets/img/oneira/picture_1.jpg
         alt:
         link: '#p4'
         layout: "right"
@@ -39,7 +39,7 @@ en: &DEFAULT_EN
         alt:
         link: '#p5'
         layout: "left" 
-    disclaimer: "ONEiRA is a work in progress, and the footage shown may not reflect the final game."     
+    disclaimer: "ONEiRA is a work in progress, and the media shown may not reflect the final game."     
   timeline:
     title: "Timeline"
     events:
