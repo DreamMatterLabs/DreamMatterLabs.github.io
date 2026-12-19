@@ -61,12 +61,12 @@ en: &DEFAULT_EN
       - title: "2026: EXPANSION"
         year: "2026"
         desc: "ONEiRA enters its third year of development and the seeds for a community are planted. We pause for global heatwaves to let our PCs cool down, and work towards wrapping primary development. We affirm that ONEiRA is a NO AI project which to us means that no generative AI was/is/or will ever be used in the making of the project."
-        image: /assets/img/timeline/oneira.jpg
+        image: /assets/img/timeline/Oneira_BH_Gathering.jpg
         alt:
       - title: "2027: FINAL LAP & FRUITING"
         year: "2027"
         desc: "ONEiRA enters its final development phase as the dreamscape is polished, narrative threads are finalized, and a community grows. What awaits? Stay tuned and find out!"
-        image: /assets/img/timeline/oneira.jpg
+        image: /assets/img/timeline/Oneira_BH_Eye Room.jpg
         alt:
 
   team:
