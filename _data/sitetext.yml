@@ -10,29 +10,35 @@ en: &DEFAULT_EN
     CTA: "JOIN OUR DISCORD TO FOLLOW DEVELOPMENT"
     content:
       - title: "Explore Surreal, Immersive Dreamscapes"
-        desc: "ONEiRA is a fantastical narrative puzzle platformer where you must explore surreal dreamscapes in a world where dreams are sold as entertainment. Inspect virtual dreamscapes and untangle the trauma hidden within."
-        image:
+        desc: "No AI was used to make this game. We're a volunteer team spread across the world, and we used no generative AI at any stage of development. ONEiRA is an atmospheric adventure where you are encouraged to lose yourself to the sights and sounds and happenings of the world while working to untangle anomalies hidden in the dreamscape."
+        image: /assets/img/oneira/picture_0.jpg
         alt:
         link: '#p1'
-        layout: "left"     
-      - title: "Uncover Secrets Buried in the Mind"
-        desc: "Some memories don’t fade—they hide. Cryptic messages and lingering voices will pull you deep into a psychological mystery. Sharpen your senses and help the mind behind the dream process their deeply rooted pain."
-        image: /assets/img/oneira/picture_2.jpg
+        layout: "left"
+      - title: "Wander Through the Dream"
+        desc: "In this unhurried space there is no combat though you may traverse deadly puzzles and challenges. Cryptic messages and lingering voices will pull you deep into a narrative driven psychological mystery."
+        image: /assets/img/oneira/picture_1.jpg
         alt:
         link: '#p2'
-        layout: "right"    
-      - title: "Wander Through The Dream"
+        layout: "right"
+      - title: "Uncover Secrets Buried in the Mind"
         desc: "Listen closely to the characters you encounter. Will you uncover what lies beneath, or lose yourself in the dream?"
-        image: /assets/img/oneira/picture_3.jpg
+        image: /assets/img/oneira/picture_2.jpg
         alt:
         link: '#p3'
-        layout: "left"     
+        layout: "left"
+      - title: "Listen to Those You Meet"
+        desc: "Listen closely to the beings you encounter, as some know more than they let on. Will you uncover what lies beneath, or let the dream keep its secrets?"
+        image: /assets/img/oneira/picture_3.jpg
+        alt:
+        link: '#p4'
+        layout: "right"
       - title: "A Mix of Puzzles, Platforming & Exploration"
         desc: "Use your gravity pad to overcome puzzles, navigate obstacles, and explore. Get ready to suit up—and don’t forget to wishlist ONEiRA today!"
         image: /assets/img/oneira/picture_4.jpg
         alt:
-        link: '#p4'
-        layout: "right"  
+        link: '#p5'
+        layout: "left" 
     disclaimer: "ONEiRA is a work in progress, and the footage shown may not reflect the final game."     
   timeline:
     title: "Timeline"
@@ -254,9 +260,6 @@ en: &DEFAULT_EN
       - name: "Ana"
         role: "Community Manager"
         image: /assets/img/about/placeholder.png
-        social:
-          - url: https://www.linkedin.com/in/jordan-stephens-270697
-            icon: fab fa-linkedin-in 
       - name: "Jordan"
         role: "Community Manager"
         image: /assets/img/about/placeholder.png
